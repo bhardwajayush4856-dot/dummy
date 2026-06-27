@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+		<!--	created with www.mysitemapgenerator.com	-->
+		<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url>
+	<loc>https://urbannladder.vercel.app/</loc>
+	<lastmod>2026-06-27T06:26:03+01:00</lastmod>
+	<priority>1.0</priority>
+</url>
+<url>
+	<loc>https://urbannladder.vercel.app/about</loc>
+	<lastmod>2026-06-27T06:26:03+01:00</lastmod>
+	<priority>1.0</priority>
+</url>
+<url>
+	<loc>https://urbannladder.vercel.app/products</loc>
+	<lastmod>2026-06-27T06:26:03+01:00</lastmod>
+	<priority>1.0</priority>
+</url>
+<url>
+	<loc>https://urbannladder.vercel.app/blog</loc>
+	<lastmod>2026-06-27T06:26:03+01:00</lastmod>
+	<priority>1.0</priority>
+</url>
+<url>
+	<loc>https://urbannladder.vercel.app/contact</loc>
+	<lastmod>2026-06-27T06:26:03+01:00</lastmod>
+	<priority>1.0</priority>
+</url>
+</urlset>
